@@ -1,0 +1,97 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CogniForge: Tu Ecosistema de Habilidades Futuras</title>
+    <!-- Vincula la hoja de estilo CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Incluye el CDN de Tailwind CSS para el diseño -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 flex flex-col items-center p-4 sm:p-8 min-h-screen">
+
+    <!-- Header y título -->
+    <div class="w-full max-w-7xl text-center mb-8">
+        <h1 class="text-4xl font-extrabold text-gray-900 mb-2">CogniForge: Tu Ecosistema de Habilidades Futuras</h1>
+        <p class="text-xl text-gray-600">
+            Aprende y compite a un nivel extraordinario.
+        </p>
+    </div>
+
+    <!-- Contenido principal en formato de cuadrícula -->
+    <div class="w-full max-w-7xl grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Sección de MentorAI -->
+        <div class="lg:col-span-2 bg-white rounded-3xl shadow-lg p-6 flex flex-col h-[70vh]">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">MentorAI: Tu Asistente Personal</h2>
+            <div id="chat-container" class="flex-grow overflow-y-auto border border-gray-200 rounded-2xl p-4 bg-gray-50">
+                <div id="messages-container" class="space-y-4">
+                    <!-- Los mensajes del chat se renderizarán aquí dinámicamente -->
+                </div>
+            </div>
+            <form id="chat-form" class="mt-4 flex gap-2">
+                <input
+                    type="text"
+                    id="chat-input"
+                    class="flex-grow p-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    placeholder="Pregúntale a MentorAI cualquier cosa..."
+                />
+                <button
+                    type="submit"
+                    id="send-button"
+                    class="p-3 bg-blue-600 text-white rounded-full font-semibold hover:bg-blue-700 transition duration-300 shadow-lg"
+                >
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+                    </svg>
+                </button>
+            </form>
+            <p id="error-message" class="text-red-500 mt-2 text-sm hidden"></p>
+        </div>
+
+        <!-- Sección de Cogni-Quests y Desafíos Latinos -->
+        <div class="lg:col-span-1 bg-white rounded-3xl shadow-lg p-6 flex flex-col h-[70vh]">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Cogni-Quests: Proyectos de Aplicación</h2>
+            <div id="quests-container" class="flex-grow overflow-y-auto space-y-6">
+                <h3 class="text-lg font-bold text-gray-700">Desafíos para la Comunidad Latina</h3>
+                <div class="space-y-4">
+                    <!-- Los desafíos latinos se renderizarán aquí -->
+                    <div class="bg-orange-50 p-4 rounded-xl border border-orange-200 shadow-sm">
+                        <h3 class="text-lg font-semibold text-orange-800">Rompe la Brecha Educativa</h3>
+                        <p class="text-sm text-orange-600">Crea un plan de estudios gamificado para enseñar conceptos financieros básicos a jóvenes latinos en tu comunidad.</p>
+                        <div class="mt-2 flex justify-between items-center text-sm">
+                            <span class="px-2 py-1 rounded-full text-white font-bold bg-yellow-500">En progreso</span>
+                            <span class="text-gray-500 font-medium">Pensamiento Crítico</span>
+                        </div>
+                    </div>
+                    <div class="bg-orange-50 p-4 rounded-xl border border-orange-200 shadow-sm">
+                        <h3 class="text-lg font-semibold text-orange-800">El Reto del Emprendedor Social</h3>
+                        <p class="text-sm text-orange-600">Usa la **IA Generativa** para crear un prototipo de un producto de artesanía y diseña su campaña de marketing para el mercado global.</p>
+                        <div class="mt-2 flex justify-between items-center text-sm">
+                            <span class="px-2 py-1 rounded-full text-white font-bold bg-gray-400">Pendiente</span>
+                            <span class="text-gray-500 font-medium">Creatividad &amp; IA</span>
+                        </div>
+                    </div>
+                    <div class="bg-orange-50 p-4 rounded-xl border border-orange-200 shadow-sm">
+                        <h3 class="text-lg font-semibold text-orange-800">La Voz de la Comunidad</h3>
+                        <p class="text-sm text-orange-600">Diseña una estrategia de **Inteligencia Social** para una ONG que apoya a migrantes, usando mensajes que generen empatía y acción.</p>
+                        <div class="mt-2 flex justify-between items-center text-sm">
+                            <span class="px-2 py-1 rounded-full text-white font-bold bg-green-500">Completado</span>
+                            <span class="text-gray-500 font-medium">Inteligencia Social</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="text-lg font-bold text-gray-700 mt-6">Otros Desafíos</h3>
+                <div id="general-quests-container" class="space-y-4">
+                    <!-- Los desafíos generales se renderizarán aquí dinámicamente -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vincula el archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
